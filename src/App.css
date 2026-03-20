@@ -1,0 +1,81 @@
+nav {
+  display: flex;
+  justify-content: flex-end;
+  background-color: #b2977a;
+  height: 40px;
+  gap: 30px;
+  padding: 0 20px;
+}
+.logo {
+  font-size: 36px; /* больше, чем у остальных */
+  margin-right: auto; /* толкает остальные ссылки вправо */
+  text-decoration: none;
+  color: black;
+  text-transform: uppercase;
+}
+.link {
+  font-size: 20px; /* увеличиваем текст */
+  padding: 10px 5px; /* только по бокам */
+  text-decoration: none;
+  color: black;
+  text-transform: uppercase;
+}
+
+.products {
+  display: flex;
+
+  flex-wrap: wrap;
+}
+
+.product-card {
+  padding: 2%;
+
+  flex-grow: 1;
+
+  flex-basis: 16%;
+}
+
+body {
+  background-color: #f6f6f6;
+}
+
+.cont {
+  display: flex;
+
+  justify-content: center;
+}
+.product-info {
+  font-family: "Encode Sans Semi Expanded", sans-serif;
+}
+.back {
+  background-color: #f4eddd;
+
+  padding: 20px;
+
+  margin-left: 20px;
+
+  margin-right: 20px;
+
+  font-family: "Encode Sans Semi Expanded", sans-serif;
+}
+
+.change {
+  background-color: black;
+
+  color: white;
+
+  padding: 10px;
+
+  border: none;
+
+  font-family: "Encode Sans Semi Expanded", sans-serif;
+}
+
+h3,
+h4 {
+  font-family: "Encode Sans Semi Expanded", sans-serif;
+}
+
+button {
+  margin: 10px;
+}
